@@ -21,11 +21,11 @@ A RESTful API built with Node.js and Express.js for managing profile records. It
 ## Screenshots
 
 <p align="center">
-  <img src="Express Rest Api/screenshots/Get-all-Profiles.png" width="400" alt="Get" />
-  <img src="Express Rest Api/screenshots/Post-a-Profile.png" width="400" alt="Post" />
-  <img src="Express Rest Api/screenshots/Update-a-Profile.png" width="400" alt="Put" />
-  <img src="Express Rest Api/screenshots/Invalid-route.png" width="400" alt="validationError" />
-  <img src="Express Rest Api/screenshots/Validation-error.png" width="400" alt="routeError" />
+  <img src="./screenshots/Get-all-Profiles.png" width="400" alt="Get" />
+  <img src="./screenshots/Post-a-Profile.png" width="400" alt="Post" />
+  <img src="./screenshots/Update-a-Profile.png" width="400" alt="Put" />
+  <img src="./screenshots/Invalid-route.png" width="400" alt="validationError" />
+  <img src="./screenshots/Validation-error.png" width="400" alt="routeError" />
 </p>
 
 ## Project Structure 
